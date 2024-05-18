@@ -2,7 +2,6 @@ package javaBagDataStructure;
 
 import java.util.HashMap;
 import java.util.Map;
-import java.util.Set;
 
 // Bag with generic type T,
 public class Bag<T> {
@@ -38,4 +37,17 @@ public class Bag<T> {
 	public int count(T item) {
 		return map.getOrDefault(item, 0);
 	}
+	
+	// Prints all items in the bag along with their counts
+    public void print() {
+        if (map.isEmpty()) {
+            System.out.println("The bag is empty.");
+        } else {
+            System.out.println("Items in the bag:");
+            for (Map.Entry<T, Integer> entry : map.entrySet()) {
+                System.out.println(entry.getKey() + ": " + entry.getValue());
+            }
+        }
+    }
+	
 }
