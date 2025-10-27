@@ -41,9 +41,9 @@ public class Bag<T> {
 	// Prints all items in the bag along with their counts
     public void print() {
         if (map.isEmpty()) {
-            System.out.println("The bag is empty.");
+            System.out.println("The basket is empty.");
         } else {
-            System.out.println("Items in the bag:");
+            System.out.println("Items in the basket:");
             for (Map.Entry<T, Integer> entry : map.entrySet()) {
                 System.out.println(entry.getKey() + ": " + entry.getValue());
             }

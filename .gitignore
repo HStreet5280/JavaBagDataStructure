@@ -1,0 +1,21 @@
+
+---
+
+### **.gitignore**  
+
+```gitignore
+# Ignore Java class files
+*.class
+
+# Ignore log files
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+/.idea/
+/*.iml
+*.ipr
+*.iws
